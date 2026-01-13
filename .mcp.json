@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/mcp-schema.json",
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@anthropic-ai/claude-mcp-server-supabase@latest",
+        "--project-ref",
+        "YOUR_PROJECT_REF",
+        "--access-token",
+        "YOUR_ACCESS_TOKEN"
+      ]
+    }
+  }
+}
